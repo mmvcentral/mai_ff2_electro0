@@ -1,0 +1,29 @@
+
+
+[Info]
+name ="Ultimate_Mai_Shiranui_FF2"
+displayname ="Mai Shiranui ff2"
+versiondate =9,11,2024
+mugenversion =1.0
+author ="ELECTR0"
+;localcoord = 427,240
+pal.defaults =1,2,3,4,5,6
+
+[Files]
+sprite =Ultimate_Mai_Shiranui_FF2.sff
+anim =Ultimate_Mai_Shiranui_FF2.air
+sound =Ultimate_Mai_Shiranui_FF2.snd
+cmd =Ultimate_Mai_Shiranui_FF2.cmd
+cns =Ultimate_Mai_Shiranui_FF2.cns
+stcommon =common1.cns
+st =Ultimate_Mai_Shiranui_FF2.cns
+pal1=Mai.act
+pal2=Purple.act
+pal3=Blue.act
+pal4=FF3.act
+pal5=Black.act
+pal6=Pink.act
+
+[Arcade]
+intro.storyboard =
+ending.storyboard =
